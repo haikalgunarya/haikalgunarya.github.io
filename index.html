@@ -1,62 +1,144 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Calculator</title>
-    <!-- Google Font -->
-    <link
-      href="https://fonts.googleapis.com/css2?family=Roboto+Mono:wght@500&display=swap"
-      rel="stylesheet"
-    />
-    <!-- Stylesheet -->
-    <link rel="stylesheet" href="stylesheet.css" />
-    <div class="sample-header">
-      <div class="sample-header-section">
-        <h1>Proyek 2 MBKM x Progate (Kalkulator Sederhana)</h1>
-        <h2>Dibuat oleh Muhammad Haikal Gunarya</h2>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Muhammad Haikal Gunarya — Seismology</title>
+  <meta name="description" content="Muhammad Haikal Gunarya, PhD student in seismology at Institute of Science Tokyo (Nakajima Laboratory). Seismic anisotropy, receiver functions, earthquake source analysis.">
+  <meta property="og:title" content="Muhammad Haikal Gunarya — Seismology">
+  <meta property="og:description" content="PhD student in seismology at Institute of Science Tokyo.">
+  <meta property="og:image" content="assets/profile.jpg">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <nav class="container nav">
+    <a class="brand" href="index.html">M. Haikal Gunarya</a>
+    <ul>
+      <li><a href="index.html" class="active">Home</a></li>
+      <li><a href="research.html">Research</a></li>
+      <li><a href="experience.html">Experience</a></li>
+      <li><a href="news.html">News</a></li>
+      <li><a href="assets/cv.pdf" class="cv" target="_blank" rel="noopener">CV</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main class="container">
+
+  <!-- ===== Profile ===== -->
+  <section class="hero">
+    <div class="portrait">
+      <span class="initials">HG</span>
+      <!-- Put your photo at assets/profile.jpg (square, ≥ 500×500 px) -->
+      <img src="assets/profile.jpg" alt="Portrait of Muhammad Haikal Gunarya" onerror="this.remove()">
+    </div>
+    <div>
+      <h1>Muhammad Haikal Gunarya</h1>
+      <p class="role">PhD Student in Seismology</p>
+      <p class="affil">
+        Department of Earth and Planetary Sciences, Institute of Science Tokyo<br>
+        Nakajima Laboratory · Tokyo, Japan
+      </p>
+      <ul class="contact-links">
+        <li><a href="mailto:gunarya.m.9119@m.isct.ac.jp">✉ Email</a></li>
+        <li><a href="https://scholar.google.com/citations?user=ErLKYIoAAAAJ&hl=en" target="_blank" rel="noopener">Google Scholar</a></li>
+        <li><a href="https://www.linkedin.com/in/muhammad-haikal-gunarya-6411b11a0/" target="_blank" rel="noopener">LinkedIn</a></li>
+        <!-- TODO: replace 0000-0000-0000-0000 with your ORCID iD, then delete class="placeholder" -->
+        <li><a class="placeholder" href="https://orcid.org/0000-0000-0000-0000" target="_blank" rel="noopener">ORCID</a></li>
+        <li><a href="https://github.com/haikalgunarya" target="_blank" rel="noopener">GitHub</a></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ===== Short background ===== -->
+  <section class="bio">
+    <h2>About</h2>
+    <!-- TODO: rewrite in your own voice -->
+    <p>
+      I am a doctoral student in seismology at the Institute of Science Tokyo, working with
+      Prof. Junichi Nakajima. My PhD research uses receiver function analysis to study crustal
+      thickness in Japan. During my master's, I used shear-wave splitting to map crustal seismic
+      anisotropy in Northeast Japan.
+    </p>
+    <p>
+      Before coming to Japan, I earned a Bachelor of Engineering in Geophysics from Universitas
+      Syiah Kuala, Banda Aceh. I then worked as a research assistant at the Tsunami and Disaster
+      Mitigation Research Center (TDMRC). There I installed and maintained local seismic networks
+      in Aceh, analysed regional seismicity, and determined earthquake source mechanisms.
+    </p>
+  </section>
+
+  <!-- ===== Research interests ===== -->
+  <section>
+    <h2>Research Interests</h2>
+    <div class="grid grid-2">
+      <div class="card">
+        <h3>Seismic anisotropy</h3>
+        <p>Shear-wave splitting analysis to characterize crustal anisotropy beneath tectonic and active volcanic regions in Japan.</p>
+      </div>
+      <div class="card">
+        <h3>Seismic imaging</h3>
+        <p>Receiver function analysis, 1D velocity modelling and delay-time tomography to constrain crustal structure.</p>
+      </div>
+      <div class="card">
+        <h3>Earthquake source physics</h3>
+        <p>Source mechanisms of earthquakes in Sumatra, Lombok and the Andaman–Nicobar region.</p>
+      </div>
+      <div class="card">
+        <h3>Seismic waveform inversion</h3>
+        <p>Waveform-based and Bayesian moment tensor inversion for earthquake source parameters.</p>
       </div>
     </div>
-  </head>
-  <body>
-    <div class="calculator">
-      <div class="display">
-        <input type="text" placeholder="0" id="input" disabled />
-      </div>
-      <div class="calculator-keys" >
-      <div class="buttons">
-        <!-- Full Erase -->
-        <input type="button" value="AC" id="clear" />
-        <!-- Erase Single Value -->
-        <input type="button" value="DEL" id="erase" />
-        <input type="button" value="%" class="input-button" />
-        <input type="button" value="/" class="input-button" />
+  </section>
 
-        <input type="button" value="7" class="input-button" />
-        <input type="button" value="8" class="input-button" />
-        <input type="button" value="9" class="input-button" />
-        <input type="button" value="*" class="input-button" />
-        
+  <!-- ===== Skills ===== -->
+  <section>
+    <h2>Skills</h2>
+    <dl class="skills">
+      <dt>Programming</dt>
+      <dd>
+        <span class="chip">Python</span><span class="chip">Fortran</span>
+        <span class="chip">Unix Shell</span><span class="chip">MATLAB</span>
+      </dd>
+      <dt>Seismological software</dt>
+      <dd>
+        <span class="chip">SeisComP</span><span class="chip">SAC</span><span class="chip">Pyrocko / Snuffler</span>
+        <span class="chip">Grond</span><span class="chip">MFAST</span><span class="chip">SKHash</span>
+        <span class="chip">SeisBench</span><span class="chip">VELEST</span><span class="chip">HypoDD</span>
+        <span class="chip">TESSA</span><span class="chip">xQuake</span><span class="chip">GMT</span>
+      </dd>
+      <dt>Tools &amp; systems</dt>
+      <dd>
+        <span class="chip">Linux</span><span class="chip">Git</span><span class="chip">QGIS</span>
+        <span class="chip">Visual Studio</span>
+      </dd>
+      <dt>Languages</dt>
+      <dd>
+        <span class="chip">Indonesian <span class="note">· native</span></span>
+        <span class="chip">English <span class="note">· fluent</span></span>
+        <span class="chip">Japanese <span class="note">· beginner</span></span>
+      </dd>
+    </dl>
+  </section>
 
-        <input type="button" value="6" class="input-button" />
-        <input type="button" value="5" class="input-button" />
-        <input type="button" value="4" class="input-button" />
-        <input type="button" value="+" class="input-button" />
+  <!-- ===== Latest news (auto from js/news.js) ===== -->
+  <section>
+    <h2>Latest News</h2>
+    <ul class="entries news" id="news-latest"></ul>
+    <a class="more" href="news.html">All news →</a>
+  </section>
 
-        <input type="button" value="1" class="input-button" />
-        <input type="button" value="2" class="input-button" />
-        <input type="button" value="3" class="input-button" />
-        <input type="button" value="-" class="input-button" />
-        
+</main>
 
-        <input type="button" value="0" class="input-button" />
-        <input type="button" value="00" class="input-button" />
-        <input type="button" value="." class="input-button" />
-        <input type="button" value="=" id="equal" />
-        
-      </div>
-    </div>
-    <!-- Script -->
-    <script src="script.js"></script>
-  </body>
+<footer class="site-footer">
+  <div class="container">
+    <span>© 2026 Muhammad Haikal Gunarya</span>
+    <span>Last updated: December 2026</span>
+  </div>
+</footer>
+
+<script src="js/news.js"></script>
+</body>
 </html>
