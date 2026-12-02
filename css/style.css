@@ -103,7 +103,7 @@ img { max-width: 100%; display: block; }
 /* ---------- Home background map ---------- */
 body.home::before {
   content: ""; position: fixed; inset: 0; z-index: -1; pointer-events: none;
-  background: url("../assets/assets/004-6-Fig03-age-oceanic-crust-with-width-20-myr-scaled.jpg") center / cover no-repeat;
+  background: url("../assets/004-6-Fig03-age-oceanic-crust-with-width-20-myr-scaled.jpg") center / cover no-repeat;
   opacity: var(--bg-img-opacity);
   filter: var(--bg-img-filter);
 }
