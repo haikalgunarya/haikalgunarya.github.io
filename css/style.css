@@ -17,7 +17,29 @@
   --maxw: 980px;
   --serif: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
   --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --header-bg: rgba(251, 250, 247, 0.92);
+  --bg-img-opacity: 0.12;   /* Home background map: lower = fainter */
+  --bg-img-filter: none;
+  color-scheme: light;
 }
+
+/* ---------- Dark theme ("Night shift": slate + glacier teal) ---------- */
+[data-theme="dark"] {
+  --bg: #11161c;
+  --surface: #18202a;
+  --ink: #e4e8ec;
+  --muted: #98a3af;
+  --line: #2a3440;
+  --accent: #6cc0cf;
+  --accent-soft: rgba(108, 192, 207, 0.14);
+  --tag: #e3b866;
+  --tag-soft: rgba(227, 184, 102, 0.14);
+  --header-bg: rgba(17, 22, 28, 0.90);
+  --bg-img-opacity: 0.09;
+  --bg-img-filter: grayscale(0.35) brightness(0.85);
+  color-scheme: dark;
+}
+body { transition: background-color 0.25s ease, color 0.25s ease; }
 
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; }
@@ -38,7 +60,7 @@ img { max-width: 100%; display: block; }
 /* ---------- Header / navigation ---------- */
 .site-header {
   position: sticky; top: 0; z-index: 10;
-  background: rgba(251, 250, 247, 0.92);
+  background: var(--header-bg);
   backdrop-filter: blur(6px);
   border-bottom: 1px solid var(--line);
 }
@@ -56,6 +78,36 @@ img { max-width: 100%; display: block; }
 .nav ul a:hover { color: var(--ink); background: var(--line); text-decoration: none; }
 .nav ul a.active { color: var(--accent); background: var(--accent-soft); }
 .nav ul a.cv { border: 1px solid var(--accent); color: var(--accent); }
+.nav-right { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+
+/* ---------- Theme switch (sliding track with sun / moon) ---------- */
+.theme-switch {
+  position: relative; width: 58px; height: 30px; flex: none;
+  border: 1px solid var(--line); border-radius: 999px;
+  background: var(--surface); cursor: pointer; padding: 0;
+}
+.theme-switch .icon {
+  position: absolute; top: 50%; transform: translateY(-50%);
+  font-size: 13px; line-height: 1; color: var(--muted); pointer-events: none;
+}
+.theme-switch .sun  { left: 8px; }
+.theme-switch .moon { right: 8px; }
+.theme-switch .knob {
+  position: absolute; top: 3px; left: 3px; width: 22px; height: 22px;
+  border-radius: 50%; background: var(--accent);
+  transition: transform 0.25s ease;
+}
+[data-theme="dark"] .theme-switch .knob { transform: translateX(28px); }
+.theme-switch:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+/* ---------- Home background map ---------- */
+body.home::before {
+  content: ""; position: fixed; inset: 0; z-index: -1; pointer-events: none;
+  background: url("../assets/bg-japan.jpg") center / cover no-repeat;
+  opacity: var(--bg-img-opacity);
+  filter: var(--bg-img-filter);
+}
+.bg-credit { font-size: 0.78rem; }
 
 /* ---------- Page sections ---------- */
 main { padding: 44px 0 70px; }

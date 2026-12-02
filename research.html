@@ -5,6 +5,12 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Research — Muhammad Haikal Gunarya</title>
   <meta name="description" content="Publications, presentations and projects of Muhammad Haikal Gunarya.">
+  <script>
+    /* Set theme before the page draws (avoids a white flash in dark mode) */
+    (function(){try{var t=localStorage.getItem("theme");}catch(e){}
+    if(!t){t=window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";}
+    document.documentElement.setAttribute("data-theme",t);})();
+  </script>
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
@@ -12,6 +18,7 @@
 <header class="site-header">
   <nav class="container nav">
     <a class="brand" href="index.html">M. Haikal Gunarya</a>
+    <div class="nav-right">
     <ul>
       <li><a href="index.html">Home</a></li>
       <li><a href="research.html" class="active">Research</a></li>
@@ -19,6 +26,12 @@
       <li><a href="news.html">News</a></li>
       <li><a href="assets/cv.pdf" class="cv" target="_blank" rel="noopener">CV</a></li>
     </ul>
+    <button id="theme-switch" class="theme-switch" type="button" aria-label="Toggle dark theme" aria-pressed="false">
+      <span class="icon sun" aria-hidden="true">☀</span>
+      <span class="icon moon" aria-hidden="true">☾</span>
+      <span class="knob" aria-hidden="true"></span>
+    </button>
+    </div>
   </nav>
 </header>
 
@@ -177,5 +190,6 @@
   </div>
 </footer>
 
+<script src="js/theme.js"></script>
 </body>
 </html>
